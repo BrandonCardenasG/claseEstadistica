@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía de Nomenclaturas, Fórmulas y Defensa Oral — Estadística</title>
+  <style>
+    :root {
+      --primary: #1F4E79;
+      --primary-light: #EBF3FA;
+      --secondary: #2E75B6;
+      --accent: #ED7D31;
+      --accent-light: #FDF2E9;
+      --success: #2E7D32;
+      --success-light: #E8F5E9;
+      --text: #262626;
+      --text-muted: #595959;
+      --bg: #F8F9FA;
+      --card-bg: #FFFFFF;
+      --border: #DDE2E5;
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-family);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1F4E79 0%, #2E75B6 100%);
+      color: white;
+      padding: 32px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    header h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    header p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+    .badge-bar {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.2);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* Sections */
+    section {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+    h2 {
+      font-size: 20px;
+      color: var(--primary);
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary-light);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h3 {
+      font-size: 16px;
+      color: var(--secondary);
+      margin: 16px 0 8px 0;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px 0;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background-color: var(--primary-light);
+      color: var(--primary);
+      font-weight: 600;
+    }
+    tr:nth-child(even) { background-color: #FAFAFA; }
+    .symbol {
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      color: var(--primary);
+      background: #F0F4F8;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    /* Formula Cards */
+    .formula-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 12px;
+    }
+    @media (max-width: 700px) {
+      .formula-grid { grid-template-columns: 1fr; }
+    }
+    .formula-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--secondary);
+      padding: 16px;
+      border-radius: 6px;
+    }
+    .formula-title {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    .formula-math {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 14px;
+      background: #FFFFFF;
+      padding: 8px;
+      border-radius: 4px;
+      border: 1px dashed var(--border);
+      margin: 8px 0;
+      color: #1F4E79;
+    }
+    .formula-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Timing Roadmap */
+    .timing-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 16px;
+      padding: 12px;
+      background: #FAFBFD;
+      border-radius: 8px;
+      border-left: 4px solid var(--primary);
+    }
+    .time-badge {
+      background: var(--primary);
+      color: white;
+      font-weight: bold;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      height: fit-content;
+      white-space: nowrap;
+    }
+    .timeline-content h4 {
+      font-size: 14px;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .timeline-content p {
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    /* Q&A Accordion-like */
+    .qa-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .qa-q {
+      font-weight: 600;
+      color: #C0392B;
+      font-size: 14.5px;
+      margin-bottom: 6px;
+    }
+    .qa-a {
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .qa-tip {
+      font-size: 12px;
+      color: var(--success);
+      margin-top: 6px;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>Guía de Nomenclaturas, Fórmulas y Defensa Oral</h1>
+    <p>Proyecto Final de Estadística · Análisis Censal de Infraestructura INIFED (2018)</p>
+    <div class="badge-bar">
+      <span class="badge">N = 29,525 Escuelas</span>
+      <span class="badge">Clases 1, 4, 5 y 6</span>
+      <span class="badge">Tiempo de Exposición: 5 min</span>
+      <span class="badge">Preguntas: 5 min</span>
+    </div>
+  </header>
+
+  <!-- SECCIÓN 1: NOMENCLATURAS Y SÍMBOLOS -->
+  <section>
+    <h2>📖 1. Glosario de Nomenclaturas y Notación Estadística</h2>
+    <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:12px;">
+      Nomenclatura formal empleada en el documento y la presentación, alineada con las diapositivas del curso:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Símbolo</th>
+          <th>Nombre / Concepto</th>
+          <th>Definición y Rol en el Proyecto</th>
+          <th>Valor en el Proyecto</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="symbol">N</span></td>
+          <td>Población / Tamaño Censal</td>
+          <td>Total de escuelas primarias públicas filtradas en el censo 2018.</td>
+          <td><strong>29,525</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">n_R</span>, <span class="symbol">n_U</span></td>
+          <td>Tamaños de Submuestra</td>
+          <td>Número de planteles rurales (<span class="symbol">n_R</span>) y urbanos (<span class="symbol">n_U</span>).</td>
+          <td><strong>20,921</strong> y <strong>8,604</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">p̂</span> (p-gorro)</td>
+          <td>Proporción Muestral</td>
+          <td>Estimador puntual de la fracción de escuelas con Internet (<span class="symbol">x/n</span>).</td>
+          <td>Rural: <strong>23.02%</strong> | Urbano: <strong>77.64%</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">p̂_pool</span></td>
+          <td>Proporción Agrupada / Ponderada</td>
+          <td>Proporción conjunta bajo la hipótesis nula de igualdad (<span class="symbol">(x_R+x_U)/(n_R+n_U)</span>).</td>
+          <td><strong>38.94%</strong> (0.3894)</td>
+        </tr>
+        <tr>
+          <td><span class="symbol">x̄</span> (x-barra)</td>
+          <td>Media Muestral</td>
+          <td>Promedio de equipos de cómputo por escuela en cada ámbito.</td>
+          <td>Rural: <strong>4.55</strong> | Urbano: <strong>12.60</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">s</span> / <span class="symbol">s²</span></td>
+          <td>Desviación Estándar / Varianza</td>
+          <td>Medida de dispersión muestral de los equipos de cómputo.</td>
+          <td>s_R = <strong>7.73</strong> | s_U = <strong>13.96</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">EE</span> / <span class="symbol">SE</span></td>
+          <td>Error Estándar</td>
+          <td>Desviación estándar de la distribución muestral del estimador (<span class="symbol">s/√n</span>).</td>
+          <td>EE_dif (medias) = <strong>0.1597</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">Q1, Q3, IQR</span></td>
+          <td>Cuartiles y Rango Intercuartílico</td>
+          <td>Posición: 25% (<span class="symbol">Q1</span>), 75% (<span class="symbol">Q3</span>) e <span class="symbol">IQR = Q3 - Q1</span>.</td>
+          <td>Rural: IQR = <strong>5.0</strong> | Urbano: IQR = <strong>19.0</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">H0</span> / <span class="symbol">Ha</span></td>
+          <td>Hipótesis Nula / Alternativa</td>
+          <td><span class="symbol">H0</span>: no hay diferencia (<span class="symbol">p_U - p_R = 0</span>); <span class="symbol">Ha</span>: urbano supera a rural (<span class="symbol">> 0</span>).</td>
+          <td>Unilateral derecha</td>
+        </tr>
+        <tr>
+          <td><span class="symbol">α</span> (alfa)</td>
+          <td>Nivel de Significancia</td>
+          <td>Probabilidad máxima tolerada de cometer Error Tipo I (falso positivo).</td>
+          <td><strong>0.05</strong> (5%)</td>
+        </tr>
+        <tr>
+          <td><span class="symbol">Z_calc</span></td>
+          <td>Estadístico Z de Proporciones</td>
+          <td>Número de errores estándar que separan la diferencia observada del cero.</td>
+          <td><strong>87.45</strong> (crítico: 1.645)</td>
+        </tr>
+        <tr>
+          <td><span class="symbol">t_calc</span> (Welch)</td>
+          <td>Estadístico t para Varianzas Desiguales</td>
+          <td>Prueba de medias con ajuste de grados de libertad (<span class="symbol">gl = 10,837.5</span>).</td>
+          <td><strong>50.35</strong> (crítico: 1.645)</td>
+        </tr>
+        <tr>
+          <td><span class="symbol">p-valor</span></td>
+          <td>Valor de Probabilidad</td>
+          <td>Probabilidad de observar un resultado tan o más extremo si <span class="symbol">H0</span> fuera cierta.</td>
+          <td><strong>&lt; 0.0001</strong></td>
+        </tr>
+        <tr>
+          <td><span class="symbol">d</span> de Cohen</td>
+          <td>Tamaño del Efecto</td>
+          <td>Magnitud estandarizada de la diferencia de medias (<span class="symbol">d ≥ 0.80</span> es grande).</td>
+          <td><strong>0.81</strong> (Efecto Grande)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECCIÓN 2: FORMULARIO MAESTRO -->
+  <section>
+    <h2>📐 2. Fórmulas Clave y Métodos Aplicados</h2>
+
+    <div class="formula-grid">
+
+      <div class="formula-card">
+        <div class="formula-title">1. Intervalo de Confianza para Proporción (Clase 5)</div>
+        <div class="formula-math">IC_95% = p̂ ± 1.96 · √( p̂(1-p̂) / n )</div>
+        <div class="formula-desc">
+          Calcula el rango donde se encuentra la verdadera proporción poblacional con 95% de confianza.
+        </div>
+      </div>
+
+      <div class="formula-card">
+        <div class="formula-title">2. Prueba Z de Dos Proporciones (Clase 6)</div>
+        <div class="formula-math">Z = (p̂_U - p̂_R) / √( p̂_p(1-p̂_p)(1/n_U + 1/n_R) )</div>
+        <div class="formula-desc">
+          Contrasta si la brecha digital entre ciudades y campo es atribuible o no al azar del muestreo.
+        </div>
+      </div>
+
+      <div class="formula-card">
+        <div class="formula-title">3. Prueba t de Welch de Dos Medias (Clase 6)</div>
+        <div class="formula-math">t = (x̄_U - x̄_R) / √( s_U²/n_U + s_R²/n_R )</div>
+        <div class="formula-desc">
+          Compara los promedios de equipo de cómputo protegiendo contra la heterocedasticidad (varianzas desiguales).
+        </div>
+      </div>
+
+      <div class="formula-card">
+        <div class="formula-title">4. Tamaño del Efecto — d de Cohen (Clase 6)</div>
+        <div class="formula-math">d = (x̄_U - x̄_R) / s_pooled</div>
+        <div class="formula-desc">
+          Mide la relevancia práctica aislando el impacto del tamaño masivo de la muestra (d = 0.81 = Efecto Grande).
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: ESTRATEGIA DE PRESENTACIÓN DE 5 MINUTOS -->
+  <section>
+    <h2>⏱️ 3. Guion Minuto a Minuto para la Exposición Oral (5 Minutos)</h2>
+    <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:12px;">
+      Sigue esta estructura cronológica estricta para no exceder el límite de 5 minutos:
+    </p>
+
+    <div class="timing-timeline">
+      
+      <div class="timeline-item">
+        <div class="time-badge">0:00 - 0:45</div>
+        <div class="timeline-content">
+          <h4>Slide 1 · Introducción y Planteamiento</h4>
+          <p>"Buenos días profesor Álvaro. Presento la evaluación inferencial de la infraestructura escolar pública en México con datos de INIFED 2018 (N = 29,525 primarias). Nuestra pregunta central fue: ¿Existe una diferencia estadísticamente significativa y relevante en conectividad y cómputo entre escuelas rurales y urbanas?"</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="time-badge">0:45 - 1:45</div>
+        <div class="timeline-content">
+          <h4>Slide 2 y 3 · Metodología y Verificación de Supuestos</h4>
+          <p>"Articulamos 3 temas del curso: Descriptiva (Clase 1), Intervalos al 95% (Clase 5) y Pruebas Z y Welch (Clase 6). Verificamos supuestos: por el Teorema Central del Límite, con n > 20,000 los promedios son normales. Y al detectar que la varianza urbana triplica a la rural, aplicamos la prueba t de Welch para proteger el Error Tipo I."</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="time-badge">1:45 - 2:45</div>
+        <div class="timeline-content">
+          <h4>Slide 4 · Resultados en Conectividad a Internet (Prueba Z)</h4>
+          <p>"En conectividad, la brecha es dramática: solo 23.02% en rural frente a 77.64% en urbano (+54.61%). Los intervalos de confianza al 95% no se traslapan. La prueba Z arrojó Z = 87.45 (p < 0.0001), rechazando H0 categóricamente."</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="time-badge">2:45 - 3:45</div>
+        <div class="timeline-content">
+          <h4>Slide 5 · Resultados en Equipos de Cómputo (Prueba t de Welch)</h4>
+          <p>"En cómputo, la media urbana es 12.60 vs 4.55 en rural. La mediana evidencia que la mitad de escuelas rurales tienen 1 o ningún equipo, y 30.7% no tiene nada. t = 50.35 (p < 0.0001). La d de Cohen es 0.81, lo que clasifica como efecto grande."</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="time-badge">3:45 - 5:00</div>
+        <div class="timeline-content">
+          <h4>Slide 6 · Conclusión, Relevancia Práctica y Cierre</h4>
+          <p>"Distinguimos significancia de relevancia práctica: el p-valor descarta el azar, pero la d de 0.81 confirma que 3 de cada 4 primarias rurales carecen de internet, lo que exige reorientar fondos FAM. Muchas gracias, quedo atento a sus preguntas."</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: SIMULADOR DE PREGUNTAS DEL DOCENTE -->
+  <section>
+    <h2>🎯 4. Simulador de Preguntas y Respuestas para los 5 Minutos de Interrogatorio</h2>
+
+    <div class="qa-card">
+      <div class="qa-q">Pregunta 1: "¿Por qué utilizaste la prueba t de Welch en lugar de la prueba t de Student habitual?"</div>
+      <div class="qa-a">
+        <strong>Respuesta modelo:</strong> "Porque la prueba t de Student asume homogeneidad de varianzas (homocedasticidad). En nuestros datos, la varianza urbana (s² = 194.98) es más del triple que la rural (s² = 59.75). La corrección de Welch ajusta los grados de libertad (gl = 10,837.5) sin asumir varianzas iguales, protegiéndonos contra la inflación del Error Tipo I."
+      </div>
+      <div class="qa-tip">💡 Tip clave: Menciona explícitamente "heterocedasticidad" y "Error Tipo I".</div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-q">Pregunta 2: "Los conteos de computadoras tienen muchos ceros y asimetría positiva. ¿Por qué es válida una prueba paramétrica?"</div>
+      <div class="qa-a">
+        <strong>Respuesta modelo:</strong> "Por el Teorema Central del Límite (visto en la Clase 3 y 5). El TCL establece que cuando el tamaño de muestra es suficientemente grande (n >> 30), la distribución muestral de la media x̄ converge a una distribución normal, sin importar qué tan sesgada sea la población original. Al tener n_R = 20,921 y n_U = 8,604, la normalidad muestral está 100% garantizada."
+      </div>
+      <div class="qa-tip">💡 Tip clave: Cita el Teorema Central del Límite y el umbral n >> 30.</div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-q">Pregunta 3: "Si el p-valor ya es < 0.0001, ¿por qué molestarse en calcular el tamaño del efecto (d de Cohen)?"</div>
+      <div class="qa-a">
+        <strong>Respuesta modelo:</strong> "Porque en muestras censales de casi 30,000 datos, el error estándar es minúsculo, por lo que cualquier diferencia trivial arrojaría p < 0.0001. El p-valor solo responde si la diferencia es fruto del azar; la d de Cohen (0.81) responde cuánto importa esa diferencia en la práctica, confirmando que se trata de un efecto grande y sustantivo."
+      </div>
+      <div class="qa-tip">💡 Tip clave: Esta es la distinción obligatoria de la rúbrica entre significancia estadística y relevancia práctica.</div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-q">Pregunta 4: "¿Qué interpretación rigurosa tiene el intervalo de confianza al 95%?"</div>
+      <div class="qa-a">
+        <strong>Respuesta modelo:</strong> "Significa que si repitiéramos el muestreo censal 100 veces bajo las mismas condiciones y construyéramos los intervalos, el 95% de ellos contendría el verdadero parámetro poblacional. Para la brecha de conectividad, estimamos con 95% de confianza que la ventaja urbana real se ubica entre 53.56% y 55.66%."
+      </div>
+      <div class="qa-tip">💡 Tip clave: No digas 'la probabilidad de que el parámetro esté dentro es 95%' (el parámetro es fijo); di 'el método captura el parámetro en el 95% de las muestras'.</div>
+    </div>
+
+  </section>
+
+  <footer>
+    Made with IBM Bob · Guía de Estudio y Presentación Oral · Estadística 2026
+  </footer>
+
+</div>
+
+</body>
+</html>
